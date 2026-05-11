@@ -1,0 +1,213 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<test-results xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="nunit_schema_2.5.xsd" name="Pester" total="40" errors="0" failures="0" not-run="0" inconclusive="0" ignored="0" skipped="0" invalid="0" date="2026-05-10" time="20:34:59">
+  <environment clr-version="4.0.30319.42000" user-domain="ANT" cwd="C:\Users\kryasatt\Documents\Source\Nvidia_Driver_manager" platform="Microsoft Windows 11 Enterprise|C:\Windows|\Device\Harddisk0\Partition3" machine-name="REM-ATUR3S17RFY" nunit-version="2.5.8.0" os-version="10.0.26100" user="kryasatt" />
+  <culture-info current-culture="en-US" current-uiculture="en-US" />
+  <test-suite type="TestFixture" name="Pester" executed="True" result="Success" success="True" time="11.0205" asserts="0" description="Pester">
+    <results>
+      <test-suite type="TestFixture" name="C:\Users\kryasatt\Documents\Source\Nvidia_Driver_manager\tests\Get-GpuInfo.Tests.ps1" executed="True" result="Success" success="True" time="2.2029" asserts="0" description="C:\Users\kryasatt\Documents\Source\Nvidia_Driver_manager\tests\Get-GpuInfo.Tests.ps1">
+        <results>
+          <test-suite type="TestFixture" name="Test-NvidiaGpuPresent" executed="True" result="Success" success="True" time="0.6524" asserts="0" description="Test-NvidiaGpuPresent">
+            <results>
+              <test-suite type="TestFixture" name="Test-NvidiaGpuPresent.When no NVIDIA GPUs are present" executed="True" result="Success" success="True" time="0.5472" asserts="0" description="Test-NvidiaGpuPresent.When no NVIDIA GPUs are present">
+                <results>
+                  <test-case description="Should return false" name="Test-NvidiaGpuPresent.When no NVIDIA GPUs are present.Should return false" time="0.3633" asserts="0" success="True" result="Success" executed="True" />
+                </results>
+              </test-suite>
+              <test-suite type="TestFixture" name="Test-NvidiaGpuPresent.When one NVIDIA GPU is present (BUG-001 regression)" executed="True" result="Success" success="True" time="0.5793" asserts="0" description="Test-NvidiaGpuPresent.When one NVIDIA GPU is present (BUG-001 regression)">
+                <results>
+                  <test-case description="Should return true even with a single GPU object" name="Test-NvidiaGpuPresent.When one NVIDIA GPU is present (BUG-001 regression).Should return true even with a single GPU object" time="0.0136" asserts="0" success="True" result="Success" executed="True" />
+                </results>
+              </test-suite>
+              <test-suite type="TestFixture" name="Test-NvidiaGpuPresent.When multiple NVIDIA GPUs are present" executed="True" result="Success" success="True" time="0.6119" asserts="0" description="Test-NvidiaGpuPresent.When multiple NVIDIA GPUs are present">
+                <results>
+                  <test-case description="Should return true" name="Test-NvidiaGpuPresent.When multiple NVIDIA GPUs are present.Should return true" time="0.0148" asserts="0" success="True" result="Success" executed="True" />
+                </results>
+              </test-suite>
+              <test-suite type="TestFixture" name="Test-NvidiaGpuPresent.When WMI returns empty results" executed="True" result="Success" success="True" time="0.6358" asserts="0" description="Test-NvidiaGpuPresent.When WMI returns empty results">
+                <results>
+                  <test-case description="Should return false" name="Test-NvidiaGpuPresent.When WMI returns empty results.Should return false" time="0.0099" asserts="0" success="True" result="Success" executed="True" />
+                </results>
+              </test-suite>
+            </results>
+          </test-suite>
+          <test-suite type="TestFixture" name="Get-NvidiaGpuList" executed="True" result="Success" success="True" time="1.3316" asserts="0" description="Get-NvidiaGpuList">
+            <results>
+              <test-suite type="TestFixture" name="Get-NvidiaGpuList.When two NVIDIA GPUs are detected" executed="True" result="Success" success="True" time="0.5704" asserts="0" description="Get-NvidiaGpuList.When two NVIDIA GPUs are detected">
+                <results>
+                  <test-case description="Should return a result where .Count works (BUG-002 regression)" name="Get-NvidiaGpuList.When two NVIDIA GPUs are detected.Should return a result where .Count works (BUG-002 regression)" time="0.1585" asserts="0" success="True" result="Success" executed="True" />
+                  <test-case description="Should detect both GPUs" name="Get-NvidiaGpuList.When two NVIDIA GPUs are detected.Should detect both GPUs" time="0.067" asserts="0" success="True" result="Success" executed="True" />
+                  <test-case description="Should extract correct device IDs" name="Get-NvidiaGpuList.When two NVIDIA GPUs are detected.Should extract correct device IDs" time="0.1413" asserts="0" success="True" result="Success" executed="True" />
+                  <test-case description="Should extract vendor ID as 10DE" name="Get-NvidiaGpuList.When two NVIDIA GPUs are detected.Should extract vendor ID as 10DE" time="0.0435" asserts="0" success="True" result="Success" executed="True" />
+                  <test-case description="Should parse NVIDIA driver version from raw Windows version" name="Get-NvidiaGpuList.When two NVIDIA GPUs are detected.Should parse NVIDIA driver version from raw Windows version" time="0.1069" asserts="0" success="True" result="Success" executed="True" />
+                  <test-case description="Should store raw driver version" name="Get-NvidiaGpuList.When two NVIDIA GPUs are detected.Should store raw driver version" time="0.0292" asserts="0" success="True" result="Success" executed="True" />
+                </results>
+              </test-suite>
+              <test-suite type="TestFixture" name="Get-NvidiaGpuList.When one GPU is detected (BUG-002 single-object regression)" executed="True" result="Success" success="True" time="0.6325" asserts="0" description="Get-NvidiaGpuList.When one GPU is detected (BUG-002 single-object regression)">
+                <results>
+                  <test-case description="Should still return a result where .Count works" name="Get-NvidiaGpuList.When one GPU is detected (BUG-002 single-object regression).Should still return a result where .Count works" time="0.0265" asserts="0" success="True" result="Success" executed="True" />
+                </results>
+              </test-suite>
+              <test-suite type="TestFixture" name="Get-NvidiaGpuList.When no NVIDIA GPUs are found" executed="True" result="Success" success="True" time="0.6725" asserts="0" description="Get-NvidiaGpuList.When no NVIDIA GPUs are found">
+                <results>
+                  <test-case description="Should return an empty array" name="Get-NvidiaGpuList.When no NVIDIA GPUs are found.Should return an empty array" time="0.0232" asserts="0" success="True" result="Success" executed="True" />
+                </results>
+              </test-suite>
+            </results>
+          </test-suite>
+          <test-suite type="TestFixture" name="Get-GpuConfigMapping" executed="True" result="Success" success="True" time="1.4042" asserts="0" description="Get-GpuConfigMapping">
+            <results>
+              <test-suite type="TestFixture" name="Get-GpuConfigMapping.When GPUs match config entries" executed="True" result="Success" success="True" time="0.0317" asserts="0" description="Get-GpuConfigMapping.When GPUs match config entries">
+                <results>
+                  <test-case description="Should map both GPUs correctly" name="Get-GpuConfigMapping.When GPUs match config entries.Should map both GPUs correctly" time="0.0236" asserts="0" success="True" result="Success" executed="True" />
+                </results>
+              </test-suite>
+              <test-suite type="TestFixture" name="Get-GpuConfigMapping.When GPU does not match any config entry" executed="True" result="Success" success="True" time="0.0475" asserts="0" description="Get-GpuConfigMapping.When GPU does not match any config entry">
+                <results>
+                  <test-case description="Should return empty and produce a warning" name="Get-GpuConfigMapping.When GPU does not match any config entry.Should return empty and produce a warning" time="0.01" asserts="0" success="True" result="Success" executed="True" />
+                </results>
+              </test-suite>
+              <test-suite type="TestFixture" name="Get-GpuConfigMapping.When one GPU matches and one does not" executed="True" result="Success" success="True" time="0.0651" asserts="0" description="Get-GpuConfigMapping.When one GPU matches and one does not">
+                <results>
+                  <test-case description="Should return only the matched GPU" name="Get-GpuConfigMapping.When one GPU matches and one does not.Should return only the matched GPU" time="0.0116" asserts="0" success="True" result="Success" executed="True" />
+                </results>
+              </test-suite>
+            </results>
+          </test-suite>
+        </results>
+      </test-suite>
+      <test-suite type="TestFixture" name="C:\Users\kryasatt\Documents\Source\Nvidia_Driver_manager\tests\Install-NvidiaDriver.Tests.ps1" executed="True" result="Success" success="True" time="8.8175" asserts="0" description="C:\Users\kryasatt\Documents\Source\Nvidia_Driver_manager\tests\Install-NvidiaDriver.Tests.ps1">
+        <results>
+          <test-suite type="TestFixture" name="Compare-DriverVersion" executed="True" result="Success" success="True" time="0.1792" asserts="0" description="Compare-DriverVersion">
+            <results>
+              <test-suite type="TestFixture" name="Compare-DriverVersion.When installed version is older than latest" executed="True" result="Success" success="True" time="0.0335" asserts="0" description="Compare-DriverVersion.When installed version is older than latest">
+                <results>
+                  <test-case description="Should indicate update is needed" name="Compare-DriverVersion.When installed version is older than latest.Should indicate update is needed" time="0.0289" asserts="0" success="True" result="Success" executed="True" />
+                </results>
+              </test-suite>
+              <test-suite type="TestFixture" name="Compare-DriverVersion.When installed version equals latest" executed="True" result="Success" success="True" time="0.0483" asserts="0" description="Compare-DriverVersion.When installed version equals latest">
+                <results>
+                  <test-case description="Should indicate no update needed" name="Compare-DriverVersion.When installed version equals latest.Should indicate no update needed" time="0.0083" asserts="0" success="True" result="Success" executed="True" />
+                </results>
+              </test-suite>
+              <test-suite type="TestFixture" name="Compare-DriverVersion.When installed version is newer than latest" executed="True" result="Success" success="True" time="0.0633" asserts="0" description="Compare-DriverVersion.When installed version is newer than latest">
+                <results>
+                  <test-case description="Should indicate no update needed" name="Compare-DriverVersion.When installed version is newer than latest.Should indicate no update needed" time="0.0091" asserts="0" success="True" result="Success" executed="True" />
+                </results>
+              </test-suite>
+              <test-suite type="TestFixture" name="Compare-DriverVersion.When installed version is null" executed="True" result="Success" success="True" time="0.0829" asserts="0" description="Compare-DriverVersion.When installed version is null">
+                <results>
+                  <test-case description="Should recommend install" name="Compare-DriverVersion.When installed version is null.Should recommend install" time="0.0141" asserts="0" success="True" result="Success" executed="True" />
+                </results>
+              </test-suite>
+              <test-suite type="TestFixture" name="Compare-DriverVersion.When installed version is empty string" executed="True" result="Success" success="True" time="0.1093" asserts="0" description="Compare-DriverVersion.When installed version is empty string">
+                <results>
+                  <test-case description="Should recommend install" name="Compare-DriverVersion.When installed version is empty string.Should recommend install" time="0.0183" asserts="0" success="True" result="Success" executed="True" />
+                </results>
+              </test-suite>
+              <test-suite type="TestFixture" name="Compare-DriverVersion.When version strings are malformed" executed="True" result="Success" success="True" time="0.1389" asserts="0" description="Compare-DriverVersion.When version strings are malformed">
+                <results>
+                  <test-case description="Should recommend update (fail-safe)" name="Compare-DriverVersion.When version strings are malformed.Should recommend update (fail-safe)" time="0.0225" asserts="0" success="True" result="Success" executed="True" />
+                </results>
+              </test-suite>
+              <test-suite type="TestFixture" name="Compare-DriverVersion.Return object consistency" executed="True" result="Success" success="True" time="0.1742" asserts="0" description="Compare-DriverVersion.Return object consistency">
+                <results>
+                  <test-case description="Should always return NeedsUpdate, InstalledVersion, LatestVersion, Message" name="Compare-DriverVersion.Return object consistency.Should always return NeedsUpdate, InstalledVersion, LatestVersion, Message" time="0.0243" asserts="0" success="True" result="Success" executed="True" />
+                </results>
+              </test-suite>
+            </results>
+          </test-suite>
+          <test-suite type="TestFixture" name="Install-NvidiaDriver" executed="True" result="Success" success="True" time="3.4128" asserts="0" description="Install-NvidiaDriver">
+            <results>
+              <test-suite type="TestFixture" name="Install-NvidiaDriver.When installer path does not exist (BUG-003 regression)" executed="True" result="Success" success="True" time="0.0329" asserts="0" description="Install-NvidiaDriver.When installer path does not exist (BUG-003 regression)">
+                <results>
+                  <test-case description="Should return Success=false with ExitCode=-1" name="Install-NvidiaDriver.When installer path does not exist (BUG-003 regression).Should return Success=false with ExitCode=-1" time="0.0206" asserts="0" success="True" result="Success" executed="True" />
+                  <test-case description="Should always include ExitCode in return object" name="Install-NvidiaDriver.When installer path does not exist (BUG-003 regression).Should always include ExitCode in return object" time="0.006" asserts="0" success="True" result="Success" executed="True" />
+                </results>
+              </test-suite>
+              <test-suite type="TestFixture" name="Install-NvidiaDriver.When installer runs successfully" executed="True" result="Success" success="True" time="1.1136" asserts="0" description="Install-NvidiaDriver.When installer runs successfully">
+                <results>
+                  <test-case description="Should return Success=true with ExitCode=0" name="Install-NvidiaDriver.When installer runs successfully.Should return Success=true with ExitCode=0" time="1.057" asserts="0" success="True" result="Success" executed="True" />
+                </results>
+              </test-suite>
+              <test-suite type="TestFixture" name="Install-NvidiaDriver.When installer exits with code 1 (reboot needed)" executed="True" result="Success" success="True" time="2.167" asserts="0" description="Install-NvidiaDriver.When installer exits with code 1 (reboot needed)">
+                <results>
+                  <test-case description="Should return Success=true with ExitCode=1" name="Install-NvidiaDriver.When installer exits with code 1 (reboot needed).Should return Success=true with ExitCode=1" time="1.0386" asserts="0" success="True" result="Success" executed="True" />
+                </results>
+              </test-suite>
+              <test-suite type="TestFixture" name="Install-NvidiaDriver.When installer exits with unknown code" executed="True" result="Success" success="True" time="3.2272" asserts="0" description="Install-NvidiaDriver.When installer exits with unknown code">
+                <results>
+                  <test-case description="Should return Success=false with the actual exit code" name="Install-NvidiaDriver.When installer exits with unknown code.Should return Success=false with the actual exit code" time="1.0433" asserts="0" success="True" result="Success" executed="True" />
+                </results>
+              </test-suite>
+            </results>
+          </test-suite>
+          <test-suite type="TestFixture" name="Get-LatestNvidiaDriver" executed="True" result="Success" success="True" time="7.5889" asserts="0" description="Get-LatestNvidiaDriver">
+            <results>
+              <test-suite type="TestFixture" name="Get-LatestNvidiaDriver.API URL parameter (BUG-006 regression)" executed="True" result="Success" success="True" time="0.0333" asserts="0" description="Get-LatestNvidiaDriver.API URL parameter (BUG-006 regression)">
+                <results>
+                  <test-case description="Should accept a custom ApiUrl parameter" name="Get-LatestNvidiaDriver.API URL parameter (BUG-006 regression).Should accept a custom ApiUrl parameter" time="0.0152" asserts="0" success="True" result="Success" executed="True" />
+                  <test-case description="Should have a default ApiUrl value" name="Get-LatestNvidiaDriver.API URL parameter (BUG-006 regression).Should have a default ApiUrl value" time="0.0124" asserts="0" success="True" result="Success" executed="True" />
+                </results>
+              </test-suite>
+              <test-suite type="TestFixture" name="Get-LatestNvidiaDriver.When API is unreachable" executed="True" result="Success" success="True" time="4.1703" asserts="0" description="Get-LatestNvidiaDriver.When API is unreachable">
+                <results>
+                  <test-case description="Should return Success=false" name="Get-LatestNvidiaDriver.When API is unreachable.Should return Success=false" time="4.1321" asserts="0" success="True" result="Success" executed="True" />
+                </results>
+              </test-suite>
+            </results>
+          </test-suite>
+          <test-suite type="TestFixture" name="Get-NvidiaDriverPackage" executed="True" result="Success" success="True" time="8.4531" asserts="0" description="Get-NvidiaDriverPackage">
+            <results>
+              <test-suite type="TestFixture" name="Get-NvidiaDriverPackage.MinimumSizeMB parameter (BUG-008 regression)" executed="True" result="Success" success="True" time="0.0347" asserts="0" description="Get-NvidiaDriverPackage.MinimumSizeMB parameter (BUG-008 regression)">
+                <results>
+                  <test-case description="Should have a MinimumSizeMB parameter" name="Get-NvidiaDriverPackage.MinimumSizeMB parameter (BUG-008 regression).Should have a MinimumSizeMB parameter" time="0.0191" asserts="0" success="True" result="Success" executed="True" />
+                  <test-case description="Should default MinimumSizeMB to 100" name="Get-NvidiaDriverPackage.MinimumSizeMB parameter (BUG-008 regression).Should default MinimumSizeMB to 100" time="0.0076" asserts="0" success="True" result="Success" executed="True" />
+                </results>
+              </test-suite>
+              <test-suite type="TestFixture" name="Get-NvidiaDriverPackage.When cached file is below minimum size threshold" executed="True" result="Success" success="True" time="0.7925" asserts="0" description="Get-NvidiaDriverPackage.When cached file is below minimum size threshold">
+                <results>
+                  <test-case description="Should NOT accept a 2 KB file as a valid cached download" name="Get-NvidiaDriverPackage.When cached file is below minimum size threshold.Should NOT accept a 2 KB file as a valid cached download" time="0.1365" asserts="0" success="True" result="Success" executed="True" />
+                </results>
+              </test-suite>
+              <test-suite type="TestFixture" name="Get-NvidiaDriverPackage.Directory creation" executed="True" result="Success" success="True" time="0.8535" asserts="0" description="Get-NvidiaDriverPackage.Directory creation">
+                <results>
+                  <test-case description="Should create destination directory if it does not exist" name="Get-NvidiaDriverPackage.Directory creation.Should create destination directory if it does not exist" time="0.0492" asserts="0" success="True" result="Success" executed="True" />
+                </results>
+              </test-suite>
+            </results>
+          </test-suite>
+          <test-suite type="TestFixture" name="Remove-OldDriverPackages" executed="True" result="Success" success="True" time="8.592" asserts="0" description="Remove-OldDriverPackages">
+            <results>
+              <test-suite type="TestFixture" name="Remove-OldDriverPackages.When more packages exist than KeepCount" executed="True" result="Success" success="True" time="0.0736" asserts="0" description="Remove-OldDriverPackages.When more packages exist than KeepCount">
+                <results>
+                  <test-case description="Should keep only the 2 most recent files when KeepCount=2" name="Remove-OldDriverPackages.When more packages exist than KeepCount.Should keep only the 2 most recent files when KeepCount=2" time="0.027" asserts="0" success="True" result="Success" executed="True" />
+                  <test-case description="Should keep the newest files" name="Remove-OldDriverPackages.When more packages exist than KeepCount.Should keep the newest files" time="0.0073" asserts="0" success="True" result="Success" executed="True" />
+                </results>
+              </test-suite>
+              <test-suite type="TestFixture" name="Remove-OldDriverPackages.When fewer packages exist than KeepCount" executed="True" result="Success" success="True" time="0.1024" asserts="0" description="Remove-OldDriverPackages.When fewer packages exist than KeepCount">
+                <results>
+                  <test-case description="Should not delete anything" name="Remove-OldDriverPackages.When fewer packages exist than KeepCount.Should not delete anything" time="0.0129" asserts="0" success="True" result="Success" executed="True" />
+                </results>
+              </test-suite>
+              <test-suite type="TestFixture" name="Remove-OldDriverPackages.When download path does not exist" executed="True" result="Success" success="True" time="0.1326" asserts="0" description="Remove-OldDriverPackages.When download path does not exist">
+                <results>
+                  <test-case description="Should not throw" name="Remove-OldDriverPackages.When download path does not exist.Should not throw" time="0.0248" asserts="0" success="True" result="Success" executed="True" />
+                </results>
+              </test-suite>
+            </results>
+          </test-suite>
+          <test-suite type="TestFixture" name="Backup-CurrentDriver" executed="True" result="Success" success="True" time="8.6193" asserts="0" description="Backup-CurrentDriver">
+            <results>
+              <test-suite type="TestFixture" name="Backup-CurrentDriver.Parameter validation" executed="True" result="Success" success="True" time="0.0229" asserts="0" description="Backup-CurrentDriver.Parameter validation">
+                <results>
+                  <test-case description="Should accept a custom description" name="Backup-CurrentDriver.Parameter validation.Should accept a custom description" time="0.0091" asserts="0" success="True" result="Success" executed="True" />
+                  <test-case description="Should have a Description parameter of type string" name="Backup-CurrentDriver.Parameter validation.Should have a Description parameter of type string" time="0.0093" asserts="0" success="True" result="Success" executed="True" />
+                </results>
+              </test-suite>
+            </results>
+          </test-suite>
+        </results>
+      </test-suite>
+    </results>
+  </test-suite>
+</test-results>

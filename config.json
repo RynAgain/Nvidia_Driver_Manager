@@ -1,0 +1,35 @@
+{
+  "settings": {
+    "driver_download_path": "C:\\NvidiaDrivers",
+    "log_path": ".\\logs",
+    "clean_install": true,
+    "silent_install": true,
+    "reboot_after_install": false,
+    "check_interval_hours": 24,
+    "backup_current_driver": true,
+    "driver_type": "standard",
+    "allow_beta_drivers": false
+  },
+  "supported_gpus": {
+    "GTX 1080": {
+      "device_id": "1B80",
+      "product_series_id": "10",
+      "product_id": "101",
+      "os_id": "57",
+      "language_id": "1",
+      "notes": "GeForce 10 Series - GeForce GTX 1080"
+    },
+    "GTX 1080 Ti": {
+      "device_id": "1B06",
+      "product_series_id": "10",
+      "product_id": "100",
+      "os_id": "57",
+      "language_id": "1",
+      "notes": "GeForce 10 Series - GeForce GTX 1080 Ti"
+    }
+  },
+  "nvidia_api": {
+    "driver_lookup_url": "https://gfwsl.geforce.com/services_toolkit/services/com/nvidia/services/AjaxDriverService.php",
+    "download_base_url": "https://us.download.nvidia.com"
+  }
+}
